@@ -2,6 +2,10 @@
 
 **Find what you need, nearby.**
 
+[Live app](https://localleaf-marketplace.vercel.app) · [API documentation](https://localleaf-api.onrender.com/docs) · [Source code](https://github.com/harshithareddy0008/localleaf-marketplace)
+
+The API sleeps when idle, so the first search may take about a minute.
+
 LocalLeaf is a live local business discovery app. Search by category, by business name or in plain language, and see real places from OpenStreetMap in a list and on a map.
 
 ![Pharmacies near Hyderabad in a list and on a map, with one business selected](docs/images/results.webp)
@@ -213,6 +217,12 @@ Keep a value only if all three checks pass. If check 3 fails, the value is too h
 ## Deployment
 
 LocalLeaf is set up for a limited, non-commercial demonstration, with the API on Render and the web app on Vercel. Neither needs a configuration file in the repository.
+
+| Part | Address |
+|---|---|
+| Web app | https://localleaf-marketplace.vercel.app |
+| API | https://localleaf-api.onrender.com ([status](https://localleaf-api.onrender.com/api/health)) |
+| Source code | https://github.com/harshithareddy0008/localleaf-marketplace |
 
 | Setting | Render web service | Vercel project |
 |---|---|---|
